@@ -18,6 +18,7 @@
 - [Save the layout](Save-the-layout)
 - [Selection and clipboard](Selection-and-clipboard)
 - [Sorting and filtering](Sorting-and-filtering)
+- [Use the Grid in SharePoint](Use-the-Grid-in-SharePoint)
 
 **Reference**
 

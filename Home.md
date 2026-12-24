@@ -22,6 +22,7 @@
 | [Save the layout](Save-the-layout)                     | Remember widths, order, sort and filters                         |
 | [Build your own layout](Build-your-own-layout)             | Use the building blocks, or the logic without the UI             |
 | [Data Wrangler](Data-Wrangler)                     | Clean messy data step by step                                    |
+| [SharePoint](Use-the-Grid-in-SharePoint)                           | Use the Fluent Grid in an SPFx web part                          |
 | [Keyboard shortcuts](Keyboard-shortcuts)                     | Every key the Grid understands                                   |
 
 ## Reference
